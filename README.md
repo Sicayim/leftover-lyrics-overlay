@@ -1,5 +1,7 @@
 # Lyrics Overlay
 
+get your spotify lyrics on top of your screen
+
 A menu bar app for macOS 13+ that shows the lyrics of whatever Spotify is playing, in glowing text on top of your screen, with white flashes from the corners on bass hits.
 
 ## Build
